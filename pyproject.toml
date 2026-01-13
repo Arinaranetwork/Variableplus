@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "variableplus"
+version = "0.3.0"
+description = "Symbolic Computation & Scientific Expression Layer for Python"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [
+    {name = "Variable+ Team"}
+]
+keywords = [
+    "math",
+    "physics",
+    "chemistry",
+    "symbolic",
+    "computation",
+    "scientific",
+    "notation",
+    "unicode",
+    "expression",
+    "calculator"
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Education",
+    "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "mypy>=1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/variableplus/variableplus"
+Documentation = "https://github.com/variableplus/variableplus#readme"
+Repository = "https://github.com/variableplus/variableplus"
+Issues = "https://github.com/variableplus/variableplus/issues"
+
+[project.scripts]
+vplus = "variableplus.repl:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["variableplus*"]
+
+[tool.setuptools.package-data]
+variableplus = ["symbols/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+strict = true
