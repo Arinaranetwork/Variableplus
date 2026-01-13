@@ -29,8 +29,15 @@ from .errors import (
     EvaluationError,
 )
 from .domains import calc_math, calc_physics, calc_chem
+from .advanced import (
+    sigma, product,
+    factorial, permutation, combination, binomial,
+    dot, magnitude, normalize, cross, angle,
+    mean, variance, std, median,
+    gcd, lcm, is_prime, fibonacci,
+)
 
-__version__ = "0.3.0"
+__version__ = "0.4.0"
 __author__ = "Variable+ Team"
 
 __all__ = [
@@ -45,6 +52,13 @@ __all__ = [
     "tokenize",
     "translate",
     "evaluate",
+    
+    # Advanced math
+    "sigma", "product",
+    "factorial", "permutation", "combination", "binomial",
+    "dot", "magnitude", "normalize", "cross", "angle",
+    "mean", "variance", "std", "median",
+    "gcd", "lcm", "is_prime", "fibonacci",
     
     # Errors
     "VariablePlusError",

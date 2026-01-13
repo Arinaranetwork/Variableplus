@@ -2,6 +2,18 @@
 
 All notable changes to Variable+ will be documented here.
 
+## [0.4.0] - 2026-01-13
+
+### Added
+- **Complex numbers**: `i`, `j`, `ⅈ`, `ⅉ` for imaginary unit
+- **Summation function**: `sigma(1, 5, lambda i: i)` → 15
+- **Product function**: `product(1, 5, lambda i: i)` → 120
+- **Vector operations**: `dot()`, `cross()`, `magnitude()`, `normalize()`, `angle()`
+- **Combinatorics**: `permutation()`, `combination()`, `binomial()`
+- **Statistics**: `mean()`, `variance()`, `std()`, `median()`
+- **Number theory**: `gcd()`, `lcm()`, `is_prime()`, `fibonacci()`
+- Extended evaluator whitelist: `range`, `len`, `list`, `tuple`, `zip`
+
 ## [0.3.0] - 2026-01-13
 
 ### Added

@@ -26,6 +26,19 @@ ALLOWED_NAMES = {
     "max": max,
     "sum": sum,
     "pow": pow,
+    "len": len,
+    "range": range,
+    "enumerate": enumerate,
+    
+    # Complex numbers
+    "complex": complex,
+    "j": 1j,
+    "i": 1j,
+    
+    # List/tuple helpers for vectors
+    "list": list,
+    "tuple": tuple,
+    "zip": zip,
     
     # Boolean
     "True": True,
