@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "variableplus"
-version = "0.4.0"
+version = "0.5.0"
 description = "Symbolic Computation & Scientific Expression Layer for Python"
 readme = "README.md"
 license = {text = "MIT"}
@@ -48,10 +48,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/variableplus/variableplus"
-Documentation = "https://github.com/variableplus/variableplus#readme"
-Repository = "https://github.com/variableplus/variableplus"
-Issues = "https://github.com/variableplus/variableplus/issues"
+Homepage = "https://github.com/buchorim/variableplus"
+Documentation = "https://github.com/buchorim/variableplus#readme"
+Repository = "https://github.com/buchorim/variableplus"
+Issues = "https://github.com/buchorim/variableplus/issues"
 
 [project.scripts]
 vplus = "variableplus.repl:main"

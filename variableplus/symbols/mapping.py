@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 from typing import Optional
 from functools import lru_cache
+import threading
 
 
 class SymbolMapper:
@@ -133,14 +134,16 @@ class SymbolMapper:
         
         return None
 
-
-# Global mapper instance (singleton pattern)
+# Global mapper instance (thread-safe singleton)
 _mapper_instance: Optional[SymbolMapper] = None
+_mapper_lock = threading.Lock()
 
 
 def get_mapper() -> SymbolMapper:
-    """Get the global SymbolMapper instance."""
+    """Get the global SymbolMapper instance (thread-safe)."""
     global _mapper_instance
     if _mapper_instance is None:
-        _mapper_instance = SymbolMapper()
+        with _mapper_lock:
+            if _mapper_instance is None:
+                _mapper_instance = SymbolMapper()
     return _mapper_instance

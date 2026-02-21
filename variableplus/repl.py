@@ -5,6 +5,7 @@ A simple interactive calculator for Variable+ expressions.
 """
 
 import sys
+import re
 from typing import Any
 
 from variableplus import calc, show_translation
@@ -57,7 +58,7 @@ Supported Symbols:
 
 def repl():
     """Run the interactive REPL."""
-    print("Variable+ v0.2 - Interactive Calculator")
+    print("Variable+ v0.5.0 - Interactive Calculator")
     print("Type :help for commands, :quit to exit")
     print()
     
@@ -160,7 +161,6 @@ def _interactive_eval(expression: str, variables: dict[str, Any]) -> Any:
             error_msg = str(e)
             if "Missing variable" in error_msg:
                 # Extract variable name
-                import re
                 match = re.search(r"Missing variable '(\w+)'", error_msg)
                 if match:
                     var_name = match.group(1)

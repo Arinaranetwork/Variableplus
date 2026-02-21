@@ -16,8 +16,38 @@ from ..errors import (
 )
 
 
+# Safe math wrapper functions for trig reciprocals and sign
+def _sec(x: float) -> float:
+    """Secant: 1/cos(x)."""
+    return 1 / math.cos(x)
+
+
+def _csc(x: float) -> float:
+    """Cosecant: 1/sin(x)."""
+    return 1 / math.sin(x)
+
+
+def _cot(x: float) -> float:
+    """Cotangent: 1/tan(x)."""
+    return 1 / math.tan(x)
+
+
+def _sign(x: float) -> int:
+    """Sign function: returns -1, 0, or 1."""
+    return (x > 0) - (x < 0)
+
+
+def _cbrt(x: float) -> float:
+    """Cube root."""
+    return x ** (1/3) if x >= 0 else -((-x) ** (1/3))
+
+
+def _fourthrt(x: float) -> float:
+    """Fourth root."""
+    return x ** (1/4)
+
 # Whitelist of allowed names in evaluation
-ALLOWED_NAMES = {
+ALLOWED_NAMES: dict[str, Any] = {
     # Math module functions
     "math": math,
     "abs": abs,
@@ -26,19 +56,21 @@ ALLOWED_NAMES = {
     "max": max,
     "sum": sum,
     "pow": pow,
-    "len": len,
-    "range": range,
-    "enumerate": enumerate,
+    
+    # Trig reciprocals, sign, and nth roots
+    "sec": _sec,
+    "csc": _csc,
+    "cot": _cot,
+    "sign": _sign,
+    "cbrt": _cbrt,
+    "fourthrt": _fourthrt,
+    
+    # Euler's number (available as variable name 'e')
+    "e": math.e,
     
     # Complex numbers
-    "complex": complex,
     "j": 1j,
     "i": 1j,
-    
-    # List/tuple helpers for vectors
-    "list": list,
-    "tuple": tuple,
-    "zip": zip,
     
     # Boolean
     "True": True,
@@ -76,7 +108,9 @@ class SafeNodeVisitor(ast.NodeVisitor):
         
         # Allow builtin safe functions
         if isinstance(node.func, ast.Name):
-            if node.func.id in ("abs", "round", "min", "max", "sum", "pow"):
+            if node.func.id in ("abs", "round", "min", "max", "sum", "pow",
+                                "sec", "csc", "cot", "sign",
+                                "cbrt", "fourthrt"):
                 self.generic_visit(node)
                 return
         

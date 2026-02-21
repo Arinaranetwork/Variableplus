@@ -36,8 +36,11 @@ from .advanced import (
     mean, variance, std, median,
     gcd, lcm, is_prime, fibonacci,
 )
+from .solver import solve
+from .latex import from_latex, calc_latex
+from .units import convert, calc_units, list_units
 
-__version__ = "0.4.0"
+__version__ = "0.5.0"
 __author__ = "Variable+ Team"
 
 __all__ = [
@@ -47,6 +50,11 @@ __all__ = [
     "calc_physics",
     "calc_chem",
     "show_translation",
+    
+    # v0.5 features
+    "solve",
+    "from_latex", "calc_latex",
+    "convert", "calc_units", "list_units",
     
     # Low-level API
     "tokenize",

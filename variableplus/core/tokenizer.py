@@ -275,7 +275,7 @@ class Tokenizer:
             return True
         
         # Standard operators
-        if char in "+-*/%":
+        if char in "+-*/":
             self.tokens.append(Token(
                 TokenType.OPERATOR,
                 char,

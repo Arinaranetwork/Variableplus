@@ -11,7 +11,7 @@ import math
 
 def main():
     print("=" * 50)
-    print("Variable+ v0.3 - Symbolic Computation Layer")
+    print("Variable+ v0.4.0 - Symbolic Computation Layer")
     print("=" * 50)
     print()
     
