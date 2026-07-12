@@ -15,7 +15,7 @@ pip install variableplus
 ### From Source
 
 ```bash
-git clone https://github.com/buchorim/variableplus
+git clone https://github.com/arinaranetwork-cloud/Variableplus
 cd variableplus
 pip install -e .
 ```
@@ -23,7 +23,7 @@ pip install -e .
 ### Development Installation
 
 ```bash
-git clone https://github.com/buchorim/variableplus
+git clone https://github.com/arinaranetwork-cloud/Variableplus
 cd variableplus
 pip install -e ".[dev]"
 ```

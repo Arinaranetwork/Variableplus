@@ -28,7 +28,7 @@ pip install variableplus
 
 **From source:**
 ```bash
-git clone https://github.com/buchorim/variableplus
+git clone https://github.com/arinaranetwork-cloud/Variableplus
 cd variableplus
 pip install -e .
 ```
@@ -243,7 +243,9 @@ variableplus/
 
 ## 📜 License
 
-MIT License
+Variable+ is licensed under [Arinara Network License 1](LICENSE). Use, modification,
+distribution, and commercial use are permitted with visible credit to Arinara Network
+and retention of the license notice.
 
 ---
 

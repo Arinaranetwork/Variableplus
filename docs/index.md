@@ -2,7 +2,7 @@
 
 **Variable+** is a symbolic computation layer for Python that lets you write mathematical expressions using scientific notation (π, √, ², ×) and execute them as valid Python code.
 
-**Version:** 0.5.0 | **License:** MIT | **Python:** ≥ 3.11
+**Version:** 0.5.0 | **License:** Arinara Network License 1 | **Python:** ≥ 3.11
 
 ---
 

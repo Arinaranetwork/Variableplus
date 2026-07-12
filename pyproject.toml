@@ -7,7 +7,7 @@ name = "variableplus"
 version = "0.5.0"
 description = "Symbolic Computation & Scientific Expression Layer for Python"
 readme = "README.md"
-license = {text = "MIT"}
+license = {file = "LICENSE"}
 requires-python = ">=3.11"
 authors = [
     {name = "Variable+ Team"}
@@ -28,7 +28,7 @@ classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Education",
     "Intended Audience :: Science/Research",
-    "License :: OSI Approved :: MIT License",
+    "License :: Other/Proprietary License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
@@ -48,10 +48,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/buchorim/variableplus"
-Documentation = "https://github.com/buchorim/variableplus#readme"
-Repository = "https://github.com/buchorim/variableplus"
-Issues = "https://github.com/buchorim/variableplus/issues"
+Homepage = "https://github.com/arinaranetwork-cloud/Variableplus"
+Documentation = "https://github.com/arinaranetwork-cloud/Variableplus#readme"
+Repository = "https://github.com/arinaranetwork-cloud/Variableplus"
+Issues = "https://github.com/arinaranetwork-cloud/Variableplus/issues"
 
 [project.scripts]
 vplus = "variableplus.repl:main"
