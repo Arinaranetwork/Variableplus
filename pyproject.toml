@@ -48,10 +48,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/arinaranetwork-cloud/Variableplus"
-Documentation = "https://github.com/arinaranetwork-cloud/Variableplus#readme"
-Repository = "https://github.com/arinaranetwork-cloud/Variableplus"
-Issues = "https://github.com/arinaranetwork-cloud/Variableplus/issues"
+Homepage = "https://github.com/Arinaranetwork/Variableplus"
+Documentation = "https://github.com/Arinaranetwork/Variableplus#readme"
+Repository = "https://github.com/Arinaranetwork/Variableplus"
+Issues = "https://github.com/Arinaranetwork/Variableplus/issues"
 
 [project.scripts]
 vplus = "variableplus.repl:main"
